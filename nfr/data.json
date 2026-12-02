@@ -1,0 +1,209 @@
+{
+ "test": false,
+ "updated": "Draft done Dec 1 \u00b7 Round 1 is Thursday, Dec 3",
+ "entry": 20,
+ "roundShare": 10,
+ "overallShare": 10,
+ "roundSplit": [
+  0.6,
+  0.4
+ ],
+ "overallSplit": [
+  0.6,
+  0.4
+ ],
+ "events": [
+  "Bareback",
+  "Steer Wrestling",
+  "Team Roping",
+  "Saddle Bronc",
+  "Tie-Down",
+  "Barrels",
+  "Bulls"
+ ],
+ "roster": {
+  "Bareback": [
+   "Bradlee Miller",
+   "Jacob Lees",
+   "Jess Pope",
+   "Kade Sonnier",
+   "Keenan Hayes",
+   "Cooper Cooke",
+   "Clayton Biglow",
+   "Leighton Berry",
+   "R.C. Landingham",
+   "Cole Reiner",
+   "Jayco Roper",
+   "Tanner Aus",
+   "Luke Thrash",
+   "Garrett Shadbolt",
+   "Mason Stuller"
+  ],
+  "Steer Wrestling": [
+   "Jesse Brown",
+   "Tyler Waguespack",
+   "Cash Robb",
+   "Dalton Massey",
+   "Rowdy Parrott",
+   "Seth Peterson",
+   "Ty Erickson",
+   "Tristan Martin",
+   "J.D. Struxness",
+   "Riley Duvall",
+   "Gavin Soileau",
+   "Mike McGinn",
+   "Bridger Anderson",
+   "Trisyn Kalawaia",
+   "Holden Myers"
+  ],
+  "Team Roping": [
+   "Kaleb Driggers / Junior Nogueira",
+   "Tyler Tryan / Nicky Northcott",
+   "Korbin Rice / Cooper Freeman",
+   "James Arviso / Levi Lord",
+   "Lightning Aguilera / Kaden Profili",
+   "Andrew Ward / Jake Long",
+   "Tanner Tomlinson / Trey Yates",
+   "Clay Smith / Coleby Payne",
+   "Jake Smith / Douglas Rich",
+   "Brye Crites / Ross Ashford",
+   "Cody Snow / Lane Mitchell",
+   "Derrick Begay / Colter Todd",
+   "Ketch Kelton / Denton Dunning",
+   "Dawson Graham / Dillon Graham",
+   "Dustin Egusquiza / JC Flake"
+  ],
+  "Saddle Bronc": [
+   "Rusty Wright",
+   "Zeke Thurston",
+   "Stetson Wright",
+   "Ryder Wright",
+   "Sage Newman",
+   "Kade Bruno",
+   "Brody Wells",
+   "Wyatt Casper",
+   "Chase Brooks",
+   "Waitley Sharon",
+   "Q Taylor",
+   "Kolby Wanchuk",
+   "Statler Wright",
+   "Damian Brennan",
+   "Ben Andersen"
+  ],
+  "Tie-Down": [
+   "Riley Webb",
+   "Haven Meged",
+   "Joel Harris",
+   "Kincade Henry",
+   "Shane Hanchey",
+   "Ty Harris",
+   "Trevor Hale",
+   "Brushton Minton",
+   "John Douch",
+   "Cory Solomon",
+   "Zack Jongbloed",
+   "Tyler Calhoun",
+   "Bryce Derrer",
+   "Shad Mayfield",
+   "Quade Hiatt"
+  ],
+  "Barrels": [
+   "Hayle Gibson-Stillwell",
+   "Emily Beisel",
+   "Carlee Otero",
+   "Kassie Mowry",
+   "Hailey Kinsel",
+   "Michelle Alley",
+   "Tayla Moeykens",
+   "Megan McLeod-Sprague",
+   "Lisa Lockhart",
+   "Sydney Graham",
+   "Katelyn Scott",
+   "Makenzie Mayes",
+   "Kathy Grimes",
+   "Andrea Busby",
+   "Tricia Aldridge"
+  ],
+  "Bulls": [
+   "Noah Lee",
+   "Tristen Hutchings",
+   "Luke Mackey",
+   "Stetson Wright",
+   "T.J. Gray",
+   "John Crimber",
+   "Hayden Welsh",
+   "Qynn Andersen",
+   "Hudson Bolton",
+   "Lane Vaughan",
+   "Colten Fritzlan",
+   "Cooper James",
+   "Braxton Whitesell",
+   "Josh Frost",
+   "Jake Gardner"
+  ]
+ },
+ "players": {
+  "Bret": {
+   "photo": "photos/bret.jpg",
+   "picks": {
+    "Saddle Bronc": "Zeke Thurston",
+    "Tie-Down": "Joel Harris",
+    "Bareback": "Keenan Hayes",
+    "Steer Wrestling": "Dalton Massey",
+    "Barrels": "Andrea Busby",
+    "Team Roping": "James Arviso / Levi Lord",
+    "Bulls": "T.J. Gray"
+   }
+  },
+  "Karri": {
+   "photo": "photos/karri.jpg",
+   "picks": {
+    "Barrels": "Kassie Mowry",
+    "Team Roping": "Kaleb Driggers / Junior Nogueira",
+    "Steer Wrestling": "Tyler Waguespack",
+    "Bareback": "Tanner Aus",
+    "Bulls": "Tristen Hutchings",
+    "Saddle Bronc": "Sage Newman",
+    "Tie-Down": "Haven Meged"
+   }
+  },
+  "Neenee": {
+   "photo": "photos/neenee.jpg",
+   "picks": {
+    "Tie-Down": "Shad Mayfield",
+    "Bareback": "Bradlee Miller",
+    "Saddle Bronc": "Waitley Sharon",
+    "Team Roping": "Cody Snow / Lane Mitchell",
+    "Barrels": "Lisa Lockhart",
+    "Steer Wrestling": "Seth Peterson",
+    "Bulls": "Hayden Welsh"
+   }
+  },
+  "Teigen": {
+   "photo": "photos/teigen.jpg",
+   "picks": {
+    "Tie-Down": "Riley Webb",
+    "Bareback": "Jess Pope",
+    "Saddle Bronc": "Statler Wright",
+    "Barrels": "Hailey Kinsel",
+    "Steer Wrestling": "Rowdy Parrott",
+    "Bulls": "Josh Frost",
+    "Team Roping": "Derrick Begay / Colter Todd"
+   }
+  },
+  "Brooklyn": {
+   "photo": "photos/brooklyn.jpg",
+   "picks": {
+    "Bulls": "Stetson Wright",
+    "Tie-Down": "Kincade Henry",
+    "Team Roping": "Andrew Ward / Jake Long",
+    "Bareback": "Kade Sonnier",
+    "Barrels": "Carlee Otero",
+    "Saddle Bronc": "Stetson Wright",
+    "Steer Wrestling": "Bridger Anderson"
+   }
+  }
+ },
+ "rounds": {},
+ "average": {}
+}
