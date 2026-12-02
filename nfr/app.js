@@ -277,42 +277,6 @@ document.addEventListener('click', e => {
   }
 });
 
-// ---------- my board (owner only): best available per event, live with the draft ----------
-let CHEAT = null;
-function loadCheat() { if (CHEAT || !DRAFT_ON()) return; CHEAT = 'loading';
-  fetch('cheat.json?' + Date.now()).then(r => r.json()).then(c => { CHEAT = c; route(true); }).catch(() => { CHEAT = null; }); }
-function board() {
-  if (!DRAFT_ON()) return '<div class="empty">Only on your private copy.</div>';
-  loadCheat(); if (!CHEAT || CHEAT === 'loading' || !DRAFT) return '<div class="empty">Loading your board...</div>';
-  const me = CHEAT.me, dp = draftPicks() || {}, mine = dp[me] || {}, turn = DRAFT.order.length ? draftTurn() : null;
-  const myTurn = turn && turn.player === me;
-  let html = `<div class="card ${myTurn ? 'clock' : ''}"><h2>${myTurn ? 'YOUR PICK NOW' : turn ? 'On the clock: ' + esc(turn.player) : DRAFT.order.length ? 'Draft complete' : 'Draft not started'}</h2>
-    <div class="sub">Updates live as picks go in. Gold = best 2 still open.</div></div>`;
-  // which event to take next: value of the best one still open + how much you lose if you wait (drop to the 3rd best open)
-  const pri = ev => { const open = (CHEAT.events[ev] || []).filter(([n]) => !takenBy(ev, n));
-    if (!open.length) return { score: -1 }; const best = open[0], third = open[Math.min(2, open.length - 1)];
-    return { score: best[2] + (best[2] - third[2]) + ((CHEAT.boost || {})[ev] || 0), best: best[0], val: best[2], drop: best[2] - third[2], next: third[0] }; };
-  const ranked = D.events.filter(ev => !mine[ev]).map(ev => ({ ev, ...pri(ev) })).sort((a, b) => b.score - a.score);
-  if (ranked.length) html += `<div class="card clock"><h2>Smartest pick order right now</h2>${ranked.map((r, i) => `<div class="brow ${i === 0 ? 'top' : ''}"><div><span class="bn">${i + 1}. ${esc(r.ev)}: ${esc(r.best || '-')}</span>
-    <div class="sub">~$${r.val}k value · wait and you drop ~$${r.drop}k (to ${esc(r.next || '-')})</div></div>${i === 0 ? '<span class="tag">TAKE</span>' : ''}</div>`).join('')}
-    <div class="sub note">${esc(CHEAT.note || '')}</div></div>`;
-  html += `<div class="card"><h2>My team</h2>${D.events.map(ev => `<div class="prow"><div><div class="ev">${esc(ev)}</div><div class="pk">${mine[ev] ? esc(mine[ev]) : '<span class=sub>open</span>'}</div></div></div>`).join('')}</div>`;
-  const evs = ranked.map(r => r.ev).concat(D.events.filter(ev => mine[ev]));
-  for (const ev of evs) {
-    const list = CHEAT.events[ev] || [];
-    let shown = 0;
-    const rows = list.map(([n, why]) => {
-      const by = takenBy(ev, n);
-      if (by) return `<div class="brow gone2"><span class="bn">${esc(n)}</span><span class="sub">${esc(by)}</span></div>`;
-      shown++;
-      const top = shown <= 2, hm = shown > 2 && shown <= 4;
-      return `<div class="brow ${top ? 'top' : hm ? 'hm' : 'rest'}"><div><span class="bn">${top ? '★ ' : ''}${esc(n)}</span>${top || hm ? `<div class="sub">${esc(why)}</div>` : ''}</div>${top ? '<span class="tag">BEST</span>' : hm ? '<span class="tag hmt">HM</span>' : ''}</div>`;
-    }).join('');
-    html += `<div class="card ${mine[ev] ? 'done' : ''}"><h2>${esc(ev)}${mine[ev] ? ' · picked: ' + esc(mine[ev]) : ''}</h2>${mine[ev] ? '' : rows}</div>`;
-  }
-  return html;
-}
-
 // ---------- router ----------
 function route(keepScroll) {
   if (!D) return;
@@ -322,11 +286,11 @@ function route(keepScroll) {
   $('#upd').textContent = 'Updated: ' + D.updated;
   $('#test').style.display = D.test ? 'block' : 'none';
   const tabs = { home: 'Home', leaderboard: 'Leaders', teams: 'Teams', rounds: 'Rounds' };
-  if (DRAFT_ON()) { tabs.draft = 'Draft'; tabs.board = 'My Board'; }
+  if (DRAFT_ON()) tabs.draft = 'Draft';
   const active = page === 'team' ? 'teams' : page === 'round' ? 'rounds' : page;
   $('#nav').innerHTML = Object.entries(tabs).map(([k, v]) => `<a class="${k === active ? 'on' : ''}" href="#${k}">${v}</a>`).join('');
-  $('#main').innerHTML = (page === 'draft' || page === 'board' ? '' : dupes()) + (page === 'leaderboard' ? leaderboard() : page === 'teams' ? teams() : page === 'team' ? team(h[1])
-    : page === 'rounds' ? rounds() : page === 'round' ? round(+h[1]) : page === 'draft' ? draft() : page === 'board' ? board() : home());
+  $('#main').innerHTML = (page === 'draft' ? '' : dupes()) + (page === 'leaderboard' ? leaderboard() : page === 'teams' ? teams() : page === 'team' ? team(h[1])
+    : page === 'rounds' ? rounds() : page === 'round' ? round(+h[1]) : page === 'draft' ? draft() : home());
   if (keepScroll !== true) window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', () => route());
