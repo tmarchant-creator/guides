@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Draft done Dec 1 \u00b7 Round 1 is Thursday, Dec 3",
+ "updated": "Thru Round 1 \u00b7 Dec 4, 6:20 AM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -204,6 +204,78 @@
    }
   }
  },
- "rounds": {},
+ "rounds": {
+  "1": {
+   "Bareback": {
+    "Clayton Biglow": 30695.78,
+    "Keenan Hayes": 30695.78,
+    "Cole Reiner": 21742.84,
+    "R.C. Landingham": 15987.38,
+    "Garrett Shadbolt": 11510.91,
+    "Bradlee Miller": 8313.44,
+    "Tanner Aus": 5755.45,
+    "Jacob Lees": 3197.47
+   },
+   "Steer Wrestling": {
+    "Seth Peterson": 30695.78,
+    "Rowdy Parrott": 30695.78,
+    "J.D. Struxness": 21742.84,
+    "Bridger Anderson": 15987.38,
+    "Tyler Waguespack": 11510.91,
+    "Holden Myers": 8313.44,
+    "Tristan Martin": 5755.45,
+    "Cash Robb": 3197.47
+   },
+   "Team Roping": {
+    "Lightning Aguilera / Kaden Profili": 33893.25,
+    "Clay Smith / Coleby Payne": 27498.3,
+    "Ketch Kelton / Denton Dunning": 18865.11,
+    "Derrick Begay / Colter Todd": 18865.11,
+    "Tyler Tryan / Nicky Northcott": 9912.17,
+    "Kaleb Driggers / Junior Nogueira": 9912.17,
+    "Andrew Ward / Jake Long": 5755.45,
+    "Dustin Egusquiza / JC Flake": 3197.47
+   },
+   "Saddle Bronc": {
+    "Stetson Wright": 33893.25,
+    "Ryder Wright": 27498.3,
+    "Q Taylor": 21742.84,
+    "Zeke Thurston": 15987.38,
+    "Wyatt Casper": 9912.17,
+    "Rusty Wright": 9912.17,
+    "Brody Wells": 5755.45,
+    "Kade Bruno": 3197.47
+   },
+   "Tie-Down": {
+    "Shad Mayfield": 30695.78,
+    "Kincade Henry": 30695.78,
+    "Ty Harris": 21742.84,
+    "Quade Hiatt": 11937.24,
+    "Zack Jongbloed": 11937.24,
+    "John Douch": 11937.24,
+    "Haven Meged": 5755.45,
+    "Bryce Derrer": 3197.47
+   },
+   "Barrels": {
+    "Carlee Otero": 33893.25,
+    "Hayle Gibson-Stillwell": 24620.57,
+    "Lisa Lockhart": 24620.57,
+    "Tricia Aldridge": 15987.38,
+    "Sydney Graham": 11510.91,
+    "Kathy Grimes": 8313.44,
+    "Michelle Alley": 4476.46,
+    "Megan McLeod-Sprague": 4476.46
+   },
+   "Bulls": {
+    "Tristen Hutchings": 34350.03,
+    "John Crimber": 27955.08,
+    "Noah Lee": 22199.62,
+    "Hayden Welsh": 16444.16,
+    "Hudson Bolton": 11967.69,
+    "Stetson Wright": 8770.22,
+    "Luke Mackey": 6212.23
+   }
+  }
+ },
  "average": {}
 }
