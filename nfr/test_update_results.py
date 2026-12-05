@@ -6,7 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import update_results as U
 
-DATA = json.load(open(os.path.join(HERE, "data.json")))
+LIVE = json.load(open(os.path.join(HERE, "data.json")))
+# Tests start from the live file cut back to Round 1, whatever has been posted since
+DATA = dict(LIVE, rounds={"1": LIVE["rounds"]["1"]}, average={})
 CODE_OF = {v: k for k, v in U.CODES.items()}
 # How the PRCA feed spells some roster names
 FEED_SPELLING = {"Junior Nogueira": ("Junior", "Nunes Nogueira"), "Tyler Calhoun": ("Buck", "Calhoun"),
