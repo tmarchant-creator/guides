@@ -1,0 +1,97 @@
+name: NFR results
+
+# Adds each finished NFR go-round to nfr/data.json from the official PRCA results feed.
+# Runs on GitHub's servers: every 30 min from 11 PM to 6:30 AM Mountain (MST = UTC-7),
+# Dec 4-14 only, so the page is current by 5 AM. Safe to run any number of times.
+on:
+  schedule:
+    - cron: "*/30 6-13 4-14 12 *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - nfr/update_results.py
+      - nfr/test_update_results.py
+      - .github/workflows/nfr-results.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: nfr-results
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Offline tests
+        run: python3 nfr/test_update_results.py
+
+      - name: Backtest posted rounds against the official feed
+        run: |
+          if python3 nfr/update_results.py --check > check.json; then
+            echo "::notice title=Backtest::Posted rounds match the PRCA feed"
+          else
+            echo "::warning title=Backtest::$(tr -d '\n' < check.json | cut -c1-900)"
+          fi
+
+      - name: Add new rounds
+        id: upd
+        run: |
+          set +e
+          python3 nfr/update_results.py > report.json
+          code=$?
+          cat report.json
+          echo "::notice title=Update::$(tr -d '\n' < report.json | cut -c1-900)"
+          if [ $code -eq 2 ]; then echo "::error title=Name match::$(tr -d '\n' < report.json | cut -c1-900)"; exit 1; fi
+          exit $code
+
+      - name: Commit and push
+        id: push
+        if: steps.upd.outputs.added != ''
+        run: |
+          git config user.name "nfr-results-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nfr/data.json
+          git commit -m "NFR: results thru Round ${{ steps.upd.outputs.thru }}"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push origin HEAD:main && break
+            sleep 10
+          done
+          echo "updated=$(python3 -c 'import json;print(json.load(open("nfr/data.json"))["updated"])')" >> "$GITHUB_OUTPUT"
+
+      - name: Make sure the live page picked it up
+        if: steps.push.outputs.updated != ''
+        env:
+          WANT: ${{ steps.push.outputs.updated }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://tmarchant-creator.github.io/guides/nfr/data.json"
+          for i in $(seq 1 40); do
+            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null)
+            if [ "$got" = "$WANT" ]; then echo "::notice title=Live::Page shows: $got"; exit 0; fi
+            # Pushes made by Actions may not start a Pages build on some setups; ask for one.
+            if [ $i -eq 6 ] || [ $i -eq 20 ]; then gh api -X POST repos/${{ github.repository }}/pages/builds || true; fi
+            sleep 15
+          done
+          echo "::error title=Live::Live page still shows '$got', expected '$WANT'"; exit 1
+
+      - name: Alarm if last night's round still isn't up by 6:30 AM MT
+        if: github.event_name == 'schedule'
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, sys
+          now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(hours=7)
+          want = min((now.date() - dt.date(2026, 12, 3)).days, 10)
+          have = max([int(k) for k in json.load(open("nfr/data.json"))["rounds"]] or [0])
+          late = now.hour > 6 or (now.hour == 6 and now.minute >= 20)
+          if late and want >= 1 and have < want:
+              print(f"::error title=Round missing::Round {want} not posted yet (page has thru Round {have})")
+              sys.exit(1)
+          print(f"MT {now:%b %d %H:%M}; page thru Round {have}; expected Round {want}")
+          PY
