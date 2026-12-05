@@ -12,7 +12,6 @@ on:
     paths:
       - nfr/update_results.py
       - nfr/test_update_results.py
-      - nfr/selftest/**
       - .github/workflows/nfr-results.yml
 
 permissions:
@@ -97,51 +96,3 @@ jobs:
           print(f"MT {now:%b %d %H:%M}; page thru Round {have}; expected Round {want}")
           PY
 
-  # TEMPORARY end-to-end test on a throwaway copy (nfr/selftest/), never the real page.
-  e2e:
-    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[e2e]')
-    needs: update
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-      - name: Copy the page data minus its last round, then let the updater restore it
-        id: upd
-        run: |
-          mkdir -p nfr/selftest
-          python3 - <<'PY'
-          import json
-          d = json.load(open("nfr/data.json"))
-          last = max(d["rounds"], key=int); d["rounds"].pop(last); d["updated"] = "selftest before"
-          open("nfr/selftest/data.json", "w").write(json.dumps(d, indent=1))
-          PY
-          python3 nfr/update_results.py --data nfr/selftest/data.json | tee report.json
-          python3 - <<'PY'
-          import json, os
-          a, b = json.load(open("nfr/data.json")), json.load(open("nfr/selftest/data.json"))
-          ok = all(abs(a["rounds"][r][e].get(n, 0) - b["rounds"][r][e].get(n, 0)) < 0.03
-                   for r in a["rounds"] for e in a["events"] for n in set(a["rounds"][r][e]) | set(b["rounds"][r][e]))
-          print(f"::notice title=E2E restore::rounds {sorted(b['rounds'], key=int)} match page: {ok}; updated={b['updated']}")
-          open(os.environ["GITHUB_OUTPUT"], "a").write(f"updated={b['updated']}\n")
-          raise SystemExit(0 if ok and set(a['rounds']) == set(b['rounds']) else 1)
-          PY
-      - name: Commit and push the copy
-        run: |
-          git config user.name "nfr-results-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add nfr/selftest/data.json
-          git commit -m "NFR selftest: updater e2e"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 10; done
-      - name: Live copy shows it
-        env:
-          WANT: ${{ steps.upd.outputs.updated }}
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          url="https://tmarchant-creator.github.io/guides/nfr/selftest/data.json"
-          for i in $(seq 1 40); do
-            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null || true)
-            if [ "$got" = "$WANT" ]; then echo "::notice title=E2E live::Live copy updated after $((i*15))s: $got"; exit 0; fi
-            if [ $i -eq 6 ] || [ $i -eq 20 ]; then gh api -X POST repos/${{ github.repository }}/pages/builds && echo "::notice::asked Pages to build" || true; fi
-            sleep 15
-          done
-          echo "::error title=E2E live::Live copy still shows '$got', expected '$WANT'"; exit 1
