@@ -1,0 +1,351 @@
+{
+ "test": false,
+ "updated": "Thru Round 2 \u00b7 Dec 5, 9:57 AM MT",
+ "entry": 20,
+ "roundShare": 10,
+ "overallShare": 10,
+ "roundSplit": [
+  0.6,
+  0.4
+ ],
+ "overallSplit": [
+  0.6,
+  0.4
+ ],
+ "events": [
+  "Bareback",
+  "Steer Wrestling",
+  "Team Roping",
+  "Saddle Bronc",
+  "Tie-Down",
+  "Barrels",
+  "Bulls"
+ ],
+ "roster": {
+  "Bareback": [
+   "Bradlee Miller",
+   "Jacob Lees",
+   "Jess Pope",
+   "Kade Sonnier",
+   "Keenan Hayes",
+   "Cooper Cooke",
+   "Clayton Biglow",
+   "Leighton Berry",
+   "R.C. Landingham",
+   "Cole Reiner",
+   "Jayco Roper",
+   "Tanner Aus",
+   "Luke Thrash",
+   "Garrett Shadbolt",
+   "Mason Stuller"
+  ],
+  "Steer Wrestling": [
+   "Jesse Brown",
+   "Tyler Waguespack",
+   "Cash Robb",
+   "Dalton Massey",
+   "Rowdy Parrott",
+   "Seth Peterson",
+   "Ty Erickson",
+   "Tristan Martin",
+   "J.D. Struxness",
+   "Riley Duvall",
+   "Gavin Soileau",
+   "Mike McGinn",
+   "Bridger Anderson",
+   "Trisyn Kalawaia",
+   "Holden Myers"
+  ],
+  "Team Roping": [
+   "Kaleb Driggers / Junior Nogueira",
+   "Tyler Tryan / Nicky Northcott",
+   "Korbin Rice / Cooper Freeman",
+   "James Arviso / Levi Lord",
+   "Lightning Aguilera / Kaden Profili",
+   "Andrew Ward / Jake Long",
+   "Tanner Tomlinson / Trey Yates",
+   "Clay Smith / Coleby Payne",
+   "Jake Smith / Douglas Rich",
+   "Brye Crites / Ross Ashford",
+   "Cody Snow / Lane Mitchell",
+   "Derrick Begay / Colter Todd",
+   "Ketch Kelton / Denton Dunning",
+   "Dawson Graham / Dillon Graham",
+   "Dustin Egusquiza / JC Flake"
+  ],
+  "Saddle Bronc": [
+   "Rusty Wright",
+   "Zeke Thurston",
+   "Stetson Wright",
+   "Ryder Wright",
+   "Sage Newman",
+   "Kade Bruno",
+   "Brody Wells",
+   "Wyatt Casper",
+   "Chase Brooks",
+   "Waitley Sharon",
+   "Q Taylor",
+   "Kolby Wanchuk",
+   "Statler Wright",
+   "Damian Brennan",
+   "Ben Andersen"
+  ],
+  "Tie-Down": [
+   "Riley Webb",
+   "Haven Meged",
+   "Joel Harris",
+   "Kincade Henry",
+   "Shane Hanchey",
+   "Ty Harris",
+   "Trevor Hale",
+   "Brushton Minton",
+   "John Douch",
+   "Cory Solomon",
+   "Zack Jongbloed",
+   "Tyler Calhoun",
+   "Bryce Derrer",
+   "Shad Mayfield",
+   "Quade Hiatt"
+  ],
+  "Barrels": [
+   "Hayle Gibson-Stillwell",
+   "Emily Beisel",
+   "Carlee Otero",
+   "Kassie Mowry",
+   "Hailey Kinsel",
+   "Michelle Alley",
+   "Tayla Moeykens",
+   "Megan McLeod-Sprague",
+   "Lisa Lockhart",
+   "Sydney Graham",
+   "Katelyn Scott",
+   "Makenzie Mayes",
+   "Kathy Grimes",
+   "Andrea Busby",
+   "Tricia Aldridge"
+  ],
+  "Bulls": [
+   "Noah Lee",
+   "Tristen Hutchings",
+   "Luke Mackey",
+   "Stetson Wright",
+   "T.J. Gray",
+   "John Crimber",
+   "Hayden Welsh",
+   "Qynn Andersen",
+   "Hudson Bolton",
+   "Lane Vaughan",
+   "Colten Fritzlan",
+   "Cooper James",
+   "Braxton Whitesell",
+   "Josh Frost",
+   "Jake Gardner"
+  ]
+ },
+ "players": {
+  "Bret": {
+   "photo": "photos/bret.jpg",
+   "picks": {
+    "Saddle Bronc": "Zeke Thurston",
+    "Tie-Down": "Joel Harris",
+    "Bareback": "Keenan Hayes",
+    "Steer Wrestling": "Dalton Massey",
+    "Barrels": "Andrea Busby",
+    "Team Roping": "James Arviso / Levi Lord",
+    "Bulls": "T.J. Gray"
+   }
+  },
+  "Karri": {
+   "photo": "photos/karri.jpg",
+   "picks": {
+    "Barrels": "Kassie Mowry",
+    "Team Roping": "Kaleb Driggers / Junior Nogueira",
+    "Steer Wrestling": "Tyler Waguespack",
+    "Bareback": "Tanner Aus",
+    "Bulls": "Tristen Hutchings",
+    "Saddle Bronc": "Sage Newman",
+    "Tie-Down": "Haven Meged"
+   }
+  },
+  "Neenee": {
+   "photo": "photos/neenee.jpg",
+   "picks": {
+    "Tie-Down": "Shad Mayfield",
+    "Bareback": "Bradlee Miller",
+    "Saddle Bronc": "Waitley Sharon",
+    "Team Roping": "Cody Snow / Lane Mitchell",
+    "Barrels": "Lisa Lockhart",
+    "Steer Wrestling": "Seth Peterson",
+    "Bulls": "Hayden Welsh"
+   }
+  },
+  "Teigen": {
+   "photo": "photos/teigen.jpg",
+   "picks": {
+    "Tie-Down": "Riley Webb",
+    "Bareback": "Jess Pope",
+    "Saddle Bronc": "Statler Wright",
+    "Barrels": "Hailey Kinsel",
+    "Steer Wrestling": "Rowdy Parrott",
+    "Bulls": "Josh Frost",
+    "Team Roping": "Derrick Begay / Colter Todd"
+   }
+  },
+  "Brooklyn": {
+   "photo": "photos/brooklyn.jpg",
+   "picks": {
+    "Bulls": "Stetson Wright",
+    "Tie-Down": "Kincade Henry",
+    "Team Roping": "Andrew Ward / Jake Long",
+    "Bareback": "Kade Sonnier",
+    "Barrels": "Carlee Otero",
+    "Saddle Bronc": "Stetson Wright",
+    "Steer Wrestling": "Bridger Anderson"
+   }
+  }
+ },
+ "rounds": {
+  "1": {
+   "Bareback": {
+    "Clayton Biglow": 30695.78,
+    "Keenan Hayes": 30695.78,
+    "Cole Reiner": 21742.84,
+    "R.C. Landingham": 15987.38,
+    "Garrett Shadbolt": 11510.91,
+    "Bradlee Miller": 8313.44,
+    "Tanner Aus": 5755.45,
+    "Jacob Lees": 3197.47
+   },
+   "Steer Wrestling": {
+    "Seth Peterson": 30695.78,
+    "Rowdy Parrott": 30695.78,
+    "J.D. Struxness": 21742.84,
+    "Bridger Anderson": 15987.38,
+    "Tyler Waguespack": 11510.91,
+    "Holden Myers": 8313.44,
+    "Tristan Martin": 5755.45,
+    "Cash Robb": 3197.47
+   },
+   "Team Roping": {
+    "Lightning Aguilera / Kaden Profili": 33893.25,
+    "Clay Smith / Coleby Payne": 27498.3,
+    "Ketch Kelton / Denton Dunning": 18865.11,
+    "Derrick Begay / Colter Todd": 18865.11,
+    "Tyler Tryan / Nicky Northcott": 9912.17,
+    "Kaleb Driggers / Junior Nogueira": 9912.17,
+    "Andrew Ward / Jake Long": 5755.45,
+    "Dustin Egusquiza / JC Flake": 3197.47
+   },
+   "Saddle Bronc": {
+    "Stetson Wright": 33893.25,
+    "Ryder Wright": 27498.3,
+    "Q Taylor": 21742.84,
+    "Zeke Thurston": 15987.38,
+    "Wyatt Casper": 9912.17,
+    "Rusty Wright": 9912.17,
+    "Brody Wells": 5755.45,
+    "Kade Bruno": 3197.47
+   },
+   "Tie-Down": {
+    "Shad Mayfield": 30695.78,
+    "Kincade Henry": 30695.78,
+    "Ty Harris": 21742.84,
+    "Quade Hiatt": 11937.24,
+    "Zack Jongbloed": 11937.24,
+    "John Douch": 11937.24,
+    "Haven Meged": 5755.45,
+    "Bryce Derrer": 3197.47
+   },
+   "Barrels": {
+    "Carlee Otero": 33893.25,
+    "Hayle Gibson-Stillwell": 24620.57,
+    "Lisa Lockhart": 24620.57,
+    "Tricia Aldridge": 15987.38,
+    "Sydney Graham": 11510.91,
+    "Kathy Grimes": 8313.44,
+    "Michelle Alley": 4476.46,
+    "Megan McLeod-Sprague": 4476.46
+   },
+   "Bulls": {
+    "Tristen Hutchings": 34350.03,
+    "John Crimber": 27955.08,
+    "Noah Lee": 22199.62,
+    "Hayden Welsh": 16444.16,
+    "Hudson Bolton": 11967.69,
+    "Stetson Wright": 8770.22,
+    "Luke Mackey": 6212.23
+   }
+  },
+  "2": {
+   "Bareback": {
+    "Cole Reiner": 27498.3,
+    "Tanner Aus": 15987.38,
+    "Jayco Roper": 4476.46,
+    "Leighton Berry": 21742.84,
+    "Cooper Cooke": 8313.44,
+    "Keenan Hayes": 4476.46,
+    "Jess Pope": 11510.91,
+    "Bradlee Miller": 33893.25
+   },
+   "Steer Wrestling": {
+    "Mike McGinn": 21742.84,
+    "Seth Peterson": 1598.74,
+    "J.D. Struxness": 5755.45,
+    "Tristan Martin": 11937.24,
+    "Rowdy Parrott": 27498.3,
+    "Jesse Brown": 1598.74,
+    "Tyler Waguespack": 11937.24,
+    "Holden Myers": 11937.24,
+    "Bridger Anderson": 33893.25
+   },
+   "Team Roping": {
+    "Derrick Begay / Colter Todd": 11510.91,
+    "Cody Snow / Lane Mitchell": 5755.45,
+    "Jake Smith / Douglas Rich": 21742.84,
+    "Clay Smith / Coleby Payne": 30695.78,
+    "Korbin Rice / Cooper Freeman": 8313.44,
+    "Dustin Egusquiza / JC Flake": 15987.38,
+    "Dawson Graham / Dillon Graham": 30695.78,
+    "Ketch Kelton / Denton Dunning": 3197.47
+   },
+   "Saddle Bronc": {
+    "Chase Brooks": 16413.71,
+    "Wyatt Casper": 4476.46,
+    "Q Taylor": 16413.71,
+    "Brody Wells": 16413.71,
+    "Ryder Wright": 27498.3,
+    "Zeke Thurston": 33893.25,
+    "Ben Andersen": 8313.44,
+    "Statler Wright": 4476.46
+   },
+   "Tie-Down": {
+    "Tyler Calhoun": 16413.71,
+    "Cory Solomon": 16413.71,
+    "John Douch": 8313.44,
+    "Shane Hanchey": 16413.71,
+    "Kincade Henry": 5755.45,
+    "Haven Meged": 1598.74,
+    "Joel Harris": 27498.3,
+    "Quade Hiatt": 1598.74,
+    "Shad Mayfield": 33893.25
+   },
+   "Barrels": {
+    "Kassie Mowry": 33893.25,
+    "Hailey Kinsel": 5755.45,
+    "Tayla Moeykens": 3197.47,
+    "Megan McLeod-Sprague": 15987.38,
+    "Sydney Graham": 27498.3,
+    "Katelyn Scott": 8313.44,
+    "Makenzie Mayes": 21742.84,
+    "Tricia Aldridge": 11510.91
+   },
+   "Bulls": {
+    "Luke Mackey": 23181.69,
+    "Noah Lee": 41087.56,
+    "Jake Gardner": 28937.15,
+    "Cooper James": 34692.61
+   }
+  }
+ },
+ "average": {}
+}
