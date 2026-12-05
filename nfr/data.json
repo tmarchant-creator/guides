@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 1 \u00b7 Dec 4, 6:20 AM MT",
+ "updated": "Thru Round 2 \u00b7 Dec 5, 9:55 AM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -274,6 +274,76 @@
     "Hudson Bolton": 11967.69,
     "Stetson Wright": 8770.22,
     "Luke Mackey": 6212.23
+   }
+  },
+  "2": {
+   "Bareback": {
+    "Bradlee Miller": 33893.25,
+    "Cole Reiner": 27498.3,
+    "Leighton Berry": 21742.84,
+    "Tanner Aus": 15987.38,
+    "Jess Pope": 11510.91,
+    "Cooper Cooke": 8313.44,
+    "Jayco Roper": 4476.46,
+    "Keenan Hayes": 4476.46
+   },
+   "Steer Wrestling": {
+    "Bridger Anderson": 33893.25,
+    "Rowdy Parrott": 27498.3,
+    "Mike McGinn": 21742.84,
+    "Tristan Martin": 11937.24,
+    "Tyler Waguespack": 11937.24,
+    "Holden Myers": 11937.24,
+    "J.D. Struxness": 5755.45,
+    "Seth Peterson": 1598.73,
+    "Jesse Brown": 1598.73
+   },
+   "Team Roping": {
+    "Clay Smith / Coleby Payne": 30695.78,
+    "Dawson Graham / Dillon Graham": 30695.78,
+    "Jake Smith / Douglas Rich": 21742.84,
+    "Dustin Egusquiza / JC Flake": 15987.38,
+    "Derrick Begay / Colter Todd": 11510.91,
+    "Korbin Rice / Cooper Freeman": 8313.44,
+    "Cody Snow / Lane Mitchell": 5755.45,
+    "Ketch Kelton / Denton Dunning": 3197.47
+   },
+   "Saddle Bronc": {
+    "Zeke Thurston": 33893.25,
+    "Ryder Wright": 27498.3,
+    "Chase Brooks": 16413.71,
+    "Q Taylor": 16413.71,
+    "Brody Wells": 16413.71,
+    "Ben Andersen": 8313.44,
+    "Wyatt Casper": 4476.46,
+    "Statler Wright": 4476.46
+   },
+   "Tie-Down": {
+    "Shad Mayfield": 33893.25,
+    "Joel Harris": 27498.3,
+    "Tyler Calhoun": 16413.71,
+    "Cory Solomon": 16413.71,
+    "Shane Hanchey": 16413.71,
+    "John Douch": 8313.44,
+    "Kincade Henry": 5755.45,
+    "Haven Meged": 1598.73,
+    "Quade Hiatt": 1598.73
+   },
+   "Barrels": {
+    "Kassie Mowry": 33893.25,
+    "Sydney Graham": 27498.3,
+    "Makenzie Mayes": 21742.84,
+    "Megan McLeod-Sprague": 15987.38,
+    "Tricia Aldridge": 11510.91,
+    "Katelyn Scott": 8313.44,
+    "Hailey Kinsel": 5755.45,
+    "Tayla Moeykens": 3197.47
+   },
+   "Bulls": {
+    "Noah Lee": 41087.57,
+    "Cooper James": 34692.62,
+    "Jake Gardner": 28937.16,
+    "Luke Mackey": 23181.7
    }
   }
  },
