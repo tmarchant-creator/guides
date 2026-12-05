@@ -74,7 +74,7 @@ jobs:
         run: |
           url="https://tmarchant-creator.github.io/guides/nfr/data.json"
           for i in $(seq 1 40); do
-            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null)
+            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null || true)
             if [ "$got" = "$WANT" ]; then echo "::notice title=Live::Page shows: $got"; exit 0; fi
             # Pushes made by Actions may not start a Pages build on some setups; ask for one.
             if [ $i -eq 6 ] || [ $i -eq 20 ]; then gh api -X POST repos/${{ github.repository }}/pages/builds || true; fi
@@ -139,7 +139,7 @@ jobs:
         run: |
           url="https://tmarchant-creator.github.io/guides/nfr/selftest/data.json"
           for i in $(seq 1 40); do
-            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null)
+            got=$(curl -s "$url?t=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("updated",""))' 2>/dev/null || true)
             if [ "$got" = "$WANT" ]; then echo "::notice title=E2E live::Live copy updated after $((i*15))s: $got"; exit 0; fi
             if [ $i -eq 6 ] || [ $i -eq 20 ]; then gh api -X POST repos/${{ github.repository }}/pages/builds && echo "::notice::asked Pages to build" || true; fi
             sleep 15
