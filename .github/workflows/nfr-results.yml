@@ -2,10 +2,12 @@ name: NFR results
 
 # Adds each finished NFR go-round to nfr/data.json from the official PRCA results feed.
 # Runs on GitHub's servers: every 30 min from 11 PM to 6:30 AM Mountain (MST = UTC-7),
-# Dec 4-14 only, so the page is current by 5 AM. Safe to run any number of times.
+# so the page is current by 5 AM (the script itself stops after Dec 13). A Claude scheduled
+# task also pushes nfr/kick.txt at about 4 AM MT as a wake-up, in case GitHub's timer skips.
+# Safe to run any number of times.
 on:
   schedule:
-    - cron: "*/30 6-13 4-14 12 *"
+    - cron: "*/30 6-13 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,6 +15,7 @@ on:
       - nfr/update_results.py
       - nfr/test_update_results.py
       - .github/workflows/nfr-results.yml
+      - nfr/kick.txt
 
 permissions:
   contents: write
