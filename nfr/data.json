@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 2 \u00b7 Dec 5, 9:55 AM MT",
+ "updated": "Thru Round 3 \u00b7 Dec 6, 5:11 AM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -344,6 +344,75 @@
     "Cooper James": 34692.62,
     "Jake Gardner": 28937.16,
     "Luke Mackey": 23181.7
+   }
+  },
+  "3": {
+   "Bareback": {
+    "R.C. Landingham": 8313.44,
+    "Keenan Hayes": 33893.25,
+    "Leighton Berry": 5755.45,
+    "Clayton Biglow": 3197.47,
+    "Jess Pope": 15987.38,
+    "Mason Stuller": 11510.91,
+    "Bradlee Miller": 27498.3,
+    "Jayco Roper": 21742.84
+   },
+   "Steer Wrestling": {
+    "J.D. Struxness": 11510.91,
+    "Tristan Martin": 5755.45,
+    "Rowdy Parrott": 30695.78,
+    "Cash Robb": 30695.78,
+    "Trisyn Kalawaia": 5755.45,
+    "Mike McGinn": 21742.84,
+    "Riley Duvall": 5755.45,
+    "Gavin Soileau": 15987.38
+   },
+   "Team Roping": {
+    "Jake Smith / Douglas Rich": 15987.38,
+    "Clay Smith / Coleby Payne": 11510.91,
+    "Tanner Tomlinson / Trey Yates": 3197.47,
+    "Lightning Aguilera / Kaden Profili": 33893.25,
+    "Kaleb Driggers / Junior Nogueira": 27498.3,
+    "Dustin Egusquiza / JC Flake": 5755.45,
+    "Ketch Kelton / Denton Dunning": 8313.44,
+    "Brye Crites / Ross Ashford": 21742.84
+   },
+   "Saddle Bronc": {
+    "Brody Wells": 3197.47,
+    "Rusty Wright": 33893.25,
+    "Ryder Wright": 5755.45,
+    "Ben Andersen": 13749.15,
+    "Zeke Thurston": 8313.44,
+    "Stetson Wright": 27498.3,
+    "Damian Brennan": 13749.15,
+    "Statler Wright": 21742.84
+   },
+   "Tie-Down": {
+    "Trevor Hale": 18865.11,
+    "Shane Hanchey": 27498.3,
+    "Haven Meged": 3197.47,
+    "Riley Webb": 11510.91,
+    "Joel Harris": 8313.44,
+    "Shad Mayfield": 33893.25,
+    "Bryce Derrer": 18865.11,
+    "Cory Solomon": 5755.45
+   },
+   "Barrels": {
+    "Hailey Kinsel": 27498.3,
+    "Tayla Moeykens": 7034.45,
+    "Megan McLeod-Sprague": 3197.47,
+    "Sydney Graham": 11510.91,
+    "Katelyn Scott": 21742.84,
+    "Kathy Grimes": 15987.38,
+    "Emily Beisel": 7034.45,
+    "Kassie Mowry": 33893.25
+   },
+   "Bulls": {
+    "John Crimber": 30951.57,
+    "T.J. Gray": 25196.11,
+    "Luke Mackey": 14964.18,
+    "Noah Lee": 37346.52,
+    "Lane Vaughan": 19440.65
    }
   }
  },
