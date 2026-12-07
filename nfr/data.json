@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 3 \u00b7 Dec 6, 5:11 AM MT",
+ "updated": "Thru Round 4 \u00b7 Dec 7, 6:44 AM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -413,6 +413,77 @@
     "Luke Mackey": 14964.18,
     "Noah Lee": 37346.52,
     "Lane Vaughan": 19440.65
+   }
+  },
+  "4": {
+   "Bareback": {
+    "Jacob Lees": 13749.15,
+    "Keenan Hayes": 27498.3,
+    "Cooper Cooke": 4476.46,
+    "Luke Thrash": 8313.44,
+    "Tanner Aus": 13749.15,
+    "Bradlee Miller": 33893.25,
+    "Jayco Roper": 4476.46,
+    "R.C. Landingham": 21742.84
+   },
+   "Steer Wrestling": {
+    "Seth Peterson": 18865.11,
+    "Rowdy Parrott": 27498.3,
+    "Dalton Massey": 8526.6,
+    "Cash Robb": 8526.6,
+    "Trisyn Kalawaia": 3197.47,
+    "Bridger Anderson": 33893.25,
+    "Gavin Soileau": 8526.6,
+    "J.D. Struxness": 18865.11
+   },
+   "Team Roping": {
+    "Andrew Ward / Jake Long": 21742.84,
+    "James Arviso / Levi Lord": 15987.38,
+    "Korbin Rice / Cooper Freeman": 8313.44,
+    "Kaleb Driggers / Junior Nogueira": 11510.91,
+    "Dawson Graham / Dillon Graham": 5755.45,
+    "Ketch Kelton / Denton Dunning": 27498.3,
+    "Brye Crites / Ross Ashford": 33893.25,
+    "Jake Smith / Douglas Rich": 3197.47
+   },
+   "Saddle Bronc": {
+    "Ryder Wright": 3197.47,
+    "Stetson Wright": 21742.84,
+    "Damian Brennan": 27498.3,
+    "Kolby Wanchuk": 8526.6,
+    "Statler Wright": 33893.25,
+    "Chase Brooks": 8526.6,
+    "Wyatt Casper": 8526.6,
+    "Brody Wells": 15987.38
+   },
+   "Tie-Down": {
+    "Ty Harris": 33893.25,
+    "Riley Webb": 7034.45,
+    "Quade Hiatt": 7034.45,
+    "Joel Harris": 3197.47,
+    "Tyler Calhoun": 27498.3,
+    "Zack Jongbloed": 18865.11,
+    "John Douch": 11510.91,
+    "Trevor Hale": 18865.11
+   },
+   "Barrels": {
+    "Megan McLeod-Sprague": 9912.18,
+    "Sydney Graham": 24620.57,
+    "Katelyn Scott": 9912.18,
+    "Kathy Grimes": 24620.57,
+    "Tricia Aldridge": 5755.45,
+    "Emily Beisel": 3197.47,
+    "Carlee Otero": 15987.38,
+    "Kassie Mowry": 33893.25
+   },
+   "Bulls": {
+    "John Crimber": 22199.62,
+    "T.J. Gray": 16444.16,
+    "Luke Mackey": 6212.23,
+    "Noah Lee": 34350.03,
+    "Cooper James": 8770.22,
+    "Hudson Bolton": 11967.69,
+    "Hayden Welsh": 27955.08
    }
   }
  },
