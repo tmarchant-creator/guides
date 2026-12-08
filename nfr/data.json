@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 4 \u00b7 Dec 7, 6:44 AM MT",
+ "updated": "Thru Round 5 \u00b7 Dec 8, 5:11 AM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -484,6 +484,76 @@
     "Cooper James": 8770.22,
     "Hudson Bolton": 11967.69,
     "Hayden Welsh": 27955.08
+   }
+  },
+  "5": {
+   "Bareback": {
+    "Jacob Lees": 18865.11,
+    "Cole Reiner": 4476.46,
+    "Jayco Roper": 11510.91,
+    "R.C. Landingham": 8313.44,
+    "Clayton Biglow": 33893.25,
+    "Cooper Cooke": 18865.11,
+    "Keenan Hayes": 4476.46,
+    "Kade Sonnier": 27498.3
+   },
+   "Steer Wrestling": {
+    "Cash Robb": 33893.25,
+    "Trisyn Kalawaia": 1598.74,
+    "Tyler Waguespack": 1598.74,
+    "Riley Duvall": 27498.3,
+    "Seth Peterson": 18865.11,
+    "J.D. Struxness": 8526.6,
+    "Ty Erickson": 8526.6,
+    "Dalton Massey": 8526.6,
+    "Rowdy Parrott": 18865.11
+   },
+   "Team Roping": {
+    "Tyler Tryan / Nicky Northcott": 15987.38,
+    "Kaleb Driggers / Junior Nogueira": 3197.47,
+    "Derrick Begay / Colter Todd": 24620.57,
+    "Brye Crites / Ross Ashford": 9912.18,
+    "Tanner Tomlinson / Trey Yates": 33893.25,
+    "Andrew Ward / Jake Long": 24620.57,
+    "Lightning Aguilera / Kaden Profili": 9912.18,
+    "James Arviso / Levi Lord": 5755.45
+   },
+   "Saddle Bronc": {
+    "Damian Brennan": 5755.45,
+    "Zeke Thurston": 11510.91,
+    "Q Taylor": 33893.25,
+    "Waitley Sharon": 5755.45,
+    "Kolby Wanchuk": 15987.38,
+    "Statler Wright": 21742.84,
+    "Wyatt Casper": 5755.45,
+    "Ryder Wright": 27498.3
+   },
+   "Tie-Down": {
+    "Haven Meged": 7034.45,
+    "Riley Webb": 18865.11,
+    "Quade Hiatt": 7034.45,
+    "Tyler Calhoun": 30695.78,
+    "Ty Harris": 3197.47,
+    "John Douch": 11510.91,
+    "Shane Hanchey": 18865.11,
+    "Kincade Henry": 30695.78
+   },
+   "Barrels": {
+    "Sydney Graham": 21742.84,
+    "Katelyn Scott": 3197.47,
+    "Kathy Grimes": 33893.25,
+    "Tricia Aldridge": 27498.3,
+    "Emily Beisel": 5755.45,
+    "Carlee Otero": 15987.38,
+    "Kassie Mowry": 8313.44,
+    "Tayla Moeykens": 11510.91
+   },
+   "Bulls": {
+    "Cooper James": 19440.65,
+    "Tristen Hutchings": 30951.57,
+    "Jake Gardner": 14964.18,
+    "Lane Vaughan": 25196.11,
+    "Stetson Wright": 37346.52
    }
   }
  },

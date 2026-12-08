@@ -23,7 +23,8 @@ AVG_PURSE = 354851.11     # 1st-8th average payouts added up
 LAST_DAY = dt.date(2026, 12, 13)
 # Names the feed spells differently from the roster: feed name -> roster name
 ALIASES = {"buck calhoun": "Tyler Calhoun", "tyler buck calhoun": "Tyler Calhoun",
-           "junior nunes nogueira": "Junior Nogueira", "stetson dell wright": "Stetson Wright"}
+           "junior nunes nogueira": "Junior Nogueira", "stetson dell wright": "Stetson Wright",
+           "kassie mowry-owens": "Kassie Mowry"}
 
 
 class FeedError(Exception):
@@ -57,6 +58,13 @@ def match_name(first, last, roster_names):
     # Several with that surname (the Wrights, the Grahams): need the first name too
     first_tok = norm(first).split(" ")[0] if norm(first) else ""
     cands = [n for n in cands if norm(n).split(" ")[0] == first_tok]
+    if len(cands) == 1:
+        return cands[0]
+    # Surname changed or hyphenated (Mowry -> Mowry-Owens): same first name + one shared surname word
+    feed_last = set(norm(last).replace("-", " ").split())
+    cands = [n for n in roster_names
+             if norm(n).split(" ")[0] == first_tok
+             and feed_last & set(norm(n).replace("-", " ").split()[1:])]
     return cands[0] if len(cands) == 1 else None
 
 
