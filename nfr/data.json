@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 5 \u00b7 Dec 8, 5:11 AM MT",
+ "updated": "Thru Round 6 \u00b7 Dec 8, 10:05 PM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -554,6 +554,78 @@
     "Jake Gardner": 14964.18,
     "Lane Vaughan": 25196.11,
     "Stetson Wright": 37346.52
+   }
+  },
+  "6": {
+   "Bareback": {
+    "Mason Stuller": 8313.44,
+    "Luke Thrash": 13749.15,
+    "Cooper Cooke": 3197.47,
+    "Jayco Roper": 27498.3,
+    "Tanner Aus": 13749.15,
+    "Clayton Biglow": 33893.25,
+    "Jess Pope": 5755.45,
+    "Bradlee Miller": 21742.84
+   },
+   "Steer Wrestling": {
+    "Gavin Soileau": 5755.45,
+    "Dalton Massey": 21742.84,
+    "Tristan Martin": 13749.15,
+    "J.D. Struxness": 30695.78,
+    "Bridger Anderson": 3197.47,
+    "Tyler Waguespack": 13749.15,
+    "Jesse Brown": 8313.44,
+    "Cash Robb": 30695.78
+   },
+   "Team Roping": {
+    "Dustin Egusquiza / JC Flake": 3197.47,
+    "Dawson Graham / Dillon Graham": 30695.78,
+    "Jake Smith / Douglas Rich": 5755.45,
+    "Tanner Tomlinson / Trey Yates": 30695.78,
+    "Derrick Begay / Colter Todd": 13749.15,
+    "James Arviso / Levi Lord": 13749.15,
+    "Andrew Ward / Jake Long": 8313.44,
+    "Tyler Tryan / Nicky Northcott": 21742.84
+   },
+   "Saddle Bronc": {
+    "Ben Andersen": 13749.15,
+    "Damian Brennan": 27498.3,
+    "Waitley Sharon": 13749.15,
+    "Wyatt Casper": 4476.46,
+    "Statler Wright": 21742.84,
+    "Zeke Thurston": 33893.25,
+    "Ryder Wright": 8313.44,
+    "Stetson Wright": 4476.46
+   },
+   "Tie-Down": {
+    "Brushton Minton": 4476.46,
+    "Quade Hiatt": 8313.44,
+    "Ty Harris": 33893.25,
+    "Cory Solomon": 15987.38,
+    "Zack Jongbloed": 11510.91,
+    "John Douch": 24620.57,
+    "Shane Hanchey": 4476.46,
+    "Riley Webb": 24620.57
+   },
+   "Barrels": {
+    "Katelyn Scott": 11510.91,
+    "Kathy Grimes": 33893.25,
+    "Tricia Aldridge": 21742.84,
+    "Hayle Gibson-Stillwell": 5755.45,
+    "Kassie Mowry": 15987.38,
+    "Hailey Kinsel": 8313.44,
+    "Lisa Lockhart": 3197.47,
+    "Sydney Graham": 27498.3
+   },
+   "Bulls": {
+    "Josh Frost": 7034.45,
+    "Lane Vaughan": 3197.47,
+    "Hudson Bolton": 7034.45,
+    "T.J. Gray": 11510.91,
+    "Stetson Wright": 27498.3,
+    "John Crimber": 15987.38,
+    "Tristen Hutchings": 21742.84,
+    "Noah Lee": 33893.25
    }
   }
  },
