@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 6 \u00b7 Dec 8, 10:05 PM MT",
+ "updated": "Thru Round 7 \u00b7 Dec 9, 10:05 PM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -626,6 +626,74 @@
     "John Crimber": 15987.38,
     "Tristen Hutchings": 21742.84,
     "Noah Lee": 33893.25
+   }
+  },
+  "7": {
+   "Bareback": {
+    "Mason Stuller": 18865.11,
+    "Leighton Berry": 27498.3,
+    "Tanner Aus": 4476.46,
+    "Jayco Roper": 4476.46,
+    "Cooper Cooke": 11510.91,
+    "Jess Pope": 33893.25,
+    "Keenan Hayes": 18865.11,
+    "Bradlee Miller": 8313.44
+   },
+   "Steer Wrestling": {
+    "Riley Duvall": 4476.46,
+    "Gavin Soileau": 13749.15,
+    "Mike McGinn": 13749.15,
+    "Dalton Massey": 4476.46,
+    "J.D. Struxness": 30695.78,
+    "Bridger Anderson": 21742.84,
+    "Jesse Brown": 8313.44,
+    "Rowdy Parrott": 30695.78
+   },
+   "Team Roping": {
+    "Ketch Kelton / Denton Dunning": 3197.47,
+    "Dawson Graham / Dillon Graham": 5755.45,
+    "Korbin Rice / Cooper Freeman": 15987.38,
+    "Derrick Begay / Colter Todd": 9912.18,
+    "Andrew Ward / Jake Long": 9912.18,
+    "Clay Smith / Coleby Payne": 33893.25,
+    "Lightning Aguilera / Kaden Profili": 27498.3,
+    "Tyler Tryan / Nicky Northcott": 21742.84
+   },
+   "Saddle Bronc": {
+    "Sage Newman": 8313.44,
+    "Waitley Sharon": 3197.47,
+    "Ben Andersen": 21742.84,
+    "Damian Brennan": 13749.15,
+    "Wyatt Casper": 5755.45,
+    "Statler Wright": 13749.15,
+    "Stetson Wright": 27498.3,
+    "Zeke Thurston": 33893.25
+   },
+   "Tie-Down": {
+    "Brushton Minton": 5755.45,
+    "Cory Solomon": 15987.38,
+    "Shane Hanchey": 11510.91,
+    "Zack Jongbloed": 27498.3,
+    "Joel Harris": 33893.25,
+    "Kincade Henry": 21742.84,
+    "Ty Harris": 3197.47,
+    "Riley Webb": 8313.44
+   },
+   "Barrels": {
+    "Kathy Grimes": 27498.3,
+    "Tricia Aldridge": 3197.47,
+    "Hayle Gibson-Stillwell": 11510.91,
+    "Kassie Mowry": 33893.25,
+    "Hailey Kinsel": 15987.38,
+    "Tayla Moeykens": 5755.45,
+    "Megan McLeod-Sprague": 21742.84,
+    "Sydney Graham": 8313.44
+   },
+   "Bulls": {
+    "Colten Fritzlan": 28937.15,
+    "Hudson Bolton": 23181.69,
+    "Tristen Hutchings": 41087.56,
+    "Noah Lee": 34692.61
    }
   }
  },
