@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 7 \u00b7 Dec 9, 10:05 PM MT",
+ "updated": "Thru Round 8 \u00b7 Dec 10, 10:05 PM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -694,6 +694,80 @@
     "Hudson Bolton": 23181.69,
     "Tristen Hutchings": 41087.56,
     "Noah Lee": 34692.61
+   }
+  },
+  "8": {
+   "Bareback": {
+    "Mason Stuller": 18865.11,
+    "Jayco Roper": 5755.45,
+    "R.C. Landingham": 11510.91,
+    "Kade Sonnier": 18865.11,
+    "Clayton Biglow": 33893.25,
+    "Jess Pope": 3197.47,
+    "Keenan Hayes": 27498.3,
+    "Bradlee Miller": 8313.44
+   },
+   "Steer Wrestling": {
+    "Trisyn Kalawaia": 18865.11,
+    "Ty Erickson": 30695.78,
+    "Mike McGinn": 1598.74,
+    "Tristan Martin": 5755.45,
+    "Tyler Waguespack": 11510.91,
+    "Seth Peterson": 1598.74,
+    "Jesse Brown": 30695.78,
+    "J.D. Struxness": 18865.11,
+    "Rowdy Parrott": 8313.44
+   },
+   "Team Roping": {
+    "Jake Smith / Douglas Rich": 2984.31,
+    "Dawson Graham / Dillon Graham": 2984.31,
+    "Derrick Begay / Colter Todd": 8313.44,
+    "Korbin Rice / Cooper Freeman": 27498.3,
+    "Andrew Ward / Jake Long": 2984.31,
+    "Clay Smith / Coleby Payne": 13749.15,
+    "Lightning Aguilera / Kaden Profili": 21742.84,
+    "Tyler Tryan / Nicky Northcott": 13749.15,
+    "Kaleb Driggers / Junior Nogueira": 33893.25
+   },
+   "Saddle Bronc": {
+    "Kolby Wanchuk": 1598.74,
+    "Waitley Sharon": 27498.3,
+    "Ben Andersen": 5755.45,
+    "Wyatt Casper": 11510.91,
+    "Damian Brennan": 15987.38,
+    "Statler Wright": 8313.44,
+    "Rusty Wright": 21742.84,
+    "Ryder Wright": 1598.74,
+    "Stetson Wright": 33893.25
+   },
+   "Tie-Down": {
+    "Brushton Minton": 21742.84,
+    "Cory Solomon": 5755.45,
+    "Trevor Hale": 33893.25,
+    "John Douch": 3197.47,
+    "Ty Harris": 15987.38,
+    "Kincade Henry": 27498.3,
+    "Joel Harris": 8313.44,
+    "Riley Webb": 11510.91
+   },
+   "Barrels": {
+    "Tricia Aldridge": 15987.38,
+    "Emily Beisel": 8313.44,
+    "Carlee Otero": 5755.45,
+    "Kassie Mowry": 33893.25,
+    "Hailey Kinsel": 27498.3,
+    "Megan McLeod-Sprague": 21742.84,
+    "Lisa Lockhart": 11510.91,
+    "Kathy Grimes": 3197.47
+   },
+   "Bulls": {
+    "Qynn Andersen": 6212.23,
+    "Jake Gardner": 8770.22,
+    "Josh Frost": 16444.16,
+    "Hayden Welsh": 11967.69,
+    "Hudson Bolton": 22199.62,
+    "John Crimber": 27955.08,
+    "Tristen Hutchings": 34350.03
    }
   }
  },
