@@ -1,6 +1,6 @@
 {
  "test": false,
- "updated": "Thru Round 8 \u00b7 Dec 10, 10:05 PM MT",
+ "updated": "Thru Round 9 \u00b7 Dec 11, 10:05 PM MT",
  "entry": 20,
  "roundShare": 10,
  "overallShare": 10,
@@ -768,6 +768,79 @@
     "Hudson Bolton": 22199.62,
     "John Crimber": 27955.08,
     "Tristen Hutchings": 34350.03
+   }
+  },
+  "9": {
+   "Bareback": {
+    "Cooper Cooke": 27498.3,
+    "R.C. Landingham": 9912.18,
+    "Cole Reiner": 21742.84,
+    "Mason Stuller": 1598.74,
+    "Jacob Lees": 9912.18,
+    "Clayton Biglow": 15987.38,
+    "Jess Pope": 1598.74,
+    "Keenan Hayes": 5755.45,
+    "Bradlee Miller": 33893.25
+   },
+   "Steer Wrestling": {
+    "Holden Myers": 15987.38,
+    "Mike McGinn": 8313.44,
+    "Gavin Soileau": 3197.47,
+    "Tristan Martin": 24620.57,
+    "Tyler Waguespack": 33893.25,
+    "Bridger Anderson": 5755.45,
+    "Jesse Brown": 24620.57,
+    "J.D. Struxness": 11510.91
+   },
+   "Team Roping": {
+    "Dustin Egusquiza / JC Flake": 33893.25,
+    "Ketch Kelton / Denton Dunning": 5755.45,
+    "James Arviso / Levi Lord": 27498.3,
+    "Andrew Ward / Jake Long": 11510.91,
+    "Derrick Begay / Colter Todd": 15987.38,
+    "Clay Smith / Coleby Payne": 21742.84,
+    "Lightning Aguilera / Kaden Profili": 3197.47,
+    "Tyler Tryan / Nicky Northcott": 8313.44
+   },
+   "Saddle Bronc": {
+    "Ben Andersen": 3197.47,
+    "Wyatt Casper": 33893.25,
+    "Kolby Wanchuk": 5755.45,
+    "Damian Brennan": 9912.18,
+    "Statler Wright": 9912.18,
+    "Ryder Wright": 27498.3,
+    "Zeke Thurston": 21742.84,
+    "Stetson Wright": 15987.38
+   },
+   "Tie-Down": {
+    "Quade Hiatt": 8313.44,
+    "Brushton Minton": 13749.15,
+    "Cory Solomon": 13749.15,
+    "Tyler Calhoun": 4476.46,
+    "Shane Hanchey": 33893.25,
+    "Zack Jongbloed": 21742.84,
+    "Shad Mayfield": 4476.46,
+    "Kincade Henry": 27498.3
+   },
+   "Barrels": {
+    "Emily Beisel": 33893.25,
+    "Carlee Otero": 11510.91,
+    "Kassie Mowry": 27498.3,
+    "Hailey Kinsel": 21742.84,
+    "Sydney Graham": 5755.45,
+    "Makenzie Mayes": 3197.47,
+    "Kathy Grimes": 15987.38,
+    "Hayle Gibson-Stillwell": 8313.44
+   },
+   "Bulls": {
+    "Qynn Andersen": 3197.47,
+    "Cooper James": 8313.44,
+    "Hudson Bolton": 11510.91,
+    "Jake Gardner": 5755.45,
+    "T.J. Gray": 15987.38,
+    "John Crimber": 33893.25,
+    "Tristen Hutchings": 27498.3,
+    "Noah Lee": 21742.84
    }
   }
  },
